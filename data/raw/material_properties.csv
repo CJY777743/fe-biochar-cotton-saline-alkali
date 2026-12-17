@@ -1,0 +1,11 @@
+﻿material,property,value,unit,provenance_type,source_locator
+BC,pH,9.6,-,author_summary,Table 1
+BC@Fe,pH,4.69,-,author_summary,Table 1
+BC,Total C,463.0,g kg-1,author_summary,Table 1
+BC@Fe,Total C,461.4,g kg-1,author_summary,Table 1
+BC,Total Fe,0.2,g kg-1,author_summary,Table 1
+BC@Fe,Total Fe,2.09,g kg-1,author_summary,Table 1
+BC,Available Fe,2.24,mg kg-1,author_summary,Table 1
+BC@Fe,Available Fe,691.1,mg kg-1,author_summary,Table 1
+BC,Specific surface area,30.36,m2 g-1,author_summary,Table 1
+BC@Fe,Specific surface area,48.59,m2 g-1,author_summary,Table 1
