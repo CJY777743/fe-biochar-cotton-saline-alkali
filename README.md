@@ -11,7 +11,7 @@ a real data-analysis/visualization task, and publish the results on GitHub Pages
 | 1 | 确定真实科研需求（复现已发表论文的核心图表/统计结论） | 复现 Wang et al. 2025 *Plant and Soil*；见 "Scientific question" 与 `outputs/report.md` |
 | 2 | 自建 SKILL（目标 / 输入规范 / 分析步骤 / 质检 / 输出格式） | `skills/fe-biochar-cotton-saline-alkali/SKILL.md` + `references/data-schema.md` |
 | 3 | 调用 SKILL 完成分析，并保留 SKILL 定义、分析代码、示例数据或调用记录 | SKILL 定义见上；代码 `scripts/analyze.py` + `scripts/build_site.py`；示例数据 `data/raw/*.csv`；调用记录 `WORKFLOW_LOG.md` |
-| 4 | 发布到 GitHub Pages，可在线浏览与交互查看 | https://cjy777743.github.io/fe/ (`index.html` 含指标/处理交互筛选器) |
+| 4 | 发布到 GitHub Pages，可在线浏览与交互查看 | https://cjy777743.github.io/fe-biochar-cotton-saline-alkali/ (`index.html` 含指标/处理交互筛选器) |
 
 中文说明另见 `SKILL与项目说明.md`；本次调用的逐步记录见 `WORKFLOW_LOG.md`。
 
@@ -76,4 +76,4 @@ Under 2% BC@Fe vs CK: total fresh biomass +288.8%, net photosynthetic rate
 −39.0%. Full details and limitations are in `outputs/report.md` and the
 interactive site.
 
-**Live site:** https://cjy777743.github.io/fe/
+**Live site:** https://cjy777743.github.io/fe-biochar-cotton-saline-alkali/
