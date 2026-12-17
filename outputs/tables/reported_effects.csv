@@ -1,0 +1,35 @@
+﻿endpoint,treatment,effect_type,value,unit,beneficial_direction,source_locator
+Total fresh biomass,2% BC,fold,3.0,x CK,higher beneficial,Abstract
+Total fresh biomass,2% BC@Fe,percent,288.8,% vs CK,higher beneficial,Results p.2107
+Plant height,2% BC@Fe,percent,116.7,% vs CK,higher beneficial,Results p.2107
+Root length,2% BC@Fe,percent,104.7,% vs CK,higher beneficial,Results p.2107
+SPAD,1% BC,percent,6.6,% vs CK,higher beneficial,Results p.2107
+SPAD,2% BC,percent,11.6,% vs CK,higher beneficial,Results p.2107
+SPAD,1% BC@Fe,percent,14.0,% vs CK,higher beneficial,Results p.2107
+SPAD,2% BC@Fe,percent,37.1,% vs CK,higher beneficial,Results p.2107
+Leaf Fe,1% BC@Fe,percent,43.8,% vs CK,higher beneficial,Results p.2107 / Table S2
+Leaf Fe,2% BC@Fe,percent,171.4,% vs CK,higher beneficial,Results p.2107 / Table S2
+NPR,2% BC,percent,86.8,% vs CK,higher beneficial,Results p.2107
+NPR,2% BC@Fe,percent,130.5,% vs CK,higher beneficial,Results p.2107
+Leaf SOD,2% BC@Fe,percent,27.2,% vs CK,higher beneficial,Results p.2107
+Leaf POD,2% BC@Fe,percent,48.3,% vs CK,higher beneficial,Results p.2107
+Leaf CAT,2% BC@Fe,percent,161.4,% vs CK,higher beneficial,Results p.2107
+Leaf Na+,2% BC,percent,-19.9,% vs CK,lower beneficial,Results p.2107
+Leaf Na+,2% BC@Fe,percent,-36.8,% vs CK,lower beneficial,Results p.2107
+Leaf K+/Na+,2% BC@Fe,fold,2.8,x CK,higher beneficial,Results p.2108
+Leaf Ca2+/Na+,2% BC@Fe,fold,11.4,x CK,higher beneficial,Results p.2108
+Leaf Mg2+/Na+,2% BC@Fe,fold,3.2,x CK,higher beneficial,Results p.2108
+Soil water-soluble Na+,1% BC,percent,-14.5,% vs CK,lower beneficial,Results p.2108
+Soil water-soluble Na+,2% BC,percent,-33.4,% vs CK,lower beneficial,Results p.2108
+Soil water-soluble Na+,1% BC@Fe,percent,-15.3,% vs CK,lower beneficial,Results p.2108
+Soil water-soluble Na+,2% BC@Fe,percent,-40.6,% vs CK,lower beneficial,Results p.2108
+Soil HCO3-,1% BC,percent,-10.1,% vs CK,lower beneficial,Results p.2108-2109
+Soil HCO3-,2% BC,percent,-18.6,% vs CK,lower beneficial,Results p.2108-2109
+Soil HCO3-,1% BC@Fe,percent,-13.8,% vs CK,lower beneficial,Results p.2108-2109
+Soil HCO3-,2% BC@Fe,percent,-30.5,% vs CK,lower beneficial,Results p.2108-2109
+Soil total salt,2% BC@Fe,percent,-36.6,% vs CK,lower beneficial,Results p.2109
+Soil exchangeable Na+,2% BC@Fe,percent,-18.6,% vs CK,lower beneficial,Results p.2109 / Table S3
+Soil pH,2% BC,absolute,-0.26,pH units,lower beneficial,Results p.2109 / Table S4
+Soil pH,2% BC@Fe,absolute,-0.4,pH units,lower beneficial,Results p.2109 / Table S4
+Soil EC,2% BC,percent,-29.0,% vs CK,lower beneficial,Results p.2109 / Table S4
+Soil EC,2% BC@Fe,percent,-39.0,% vs CK,lower beneficial,Results p.2109 / Table S4
