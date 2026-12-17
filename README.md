@@ -1,30 +1,68 @@
-# Fe-modified biochar cotton saline-alkali analysis
+# Fe-modified biochar × cotton saline-alkali stress — AI4S analysis
 
-This repository package contains a reusable Codex skill for analyzing the effects of iron-modified biochar on cotton under saline-alkali stress.
+This repository packages a reusable analysis workflow (SKILL) and its invocation
+for an AI-for-Science homework: **establish a reusable SKILL, invoke it to complete
+a real data-analysis/visualization task, and publish the results on GitHub Pages.**
 
-## Contents
+## Scientific question
+
+Does iron-modified biochar (BC@Fe) alleviate saline-alkali stress in cotton more
+effectively than pristine biochar (BC)? Evidence is organized as
+soil chemistry → iron/ion homeostasis → physiology → biomass.
+
+Source paper: Wang J, Riaz M, Babar S, Wang X, Xia X, Yan B, Jiang C.
+*Iron-modified biochar alleviates salt-alkali stress in cotton by enhancing iron
+availability and rhizosphere microbiome metabolite interactions.*
+**Plant and Soil** 516, 2101–2120 (2025). doi:10.1007/s11104-025-07854-0.
+
+## Repository contents
 
 ```text
 skills/fe-biochar-cotton-saline-alkali/
-|-- SKILL.md
-`-- references/
-    `-- data-schema.md
+├── SKILL.md                      # reusable workflow definition (task 2)
+└── references/data-schema.md     # input data specification
+scripts/
+├── analyze.py                    # workflow invocation: tables + figures (task 3)
+└── build_site.py                 # build the interactive report page (task 3)
+data/processed/
+├── analysis_ready.csv            # summary-level analysis table
+└── data_dictionary.csv           # units, directions, provenance
+outputs/
+├── report.md                     # full analysis report
+├── tables/                       # summary, effect sizes, tests, reported effects
+└── figures/                      # fig01–fig06, editable SVG + 300 dpi PNG
+index.html                        # GitHub Pages entry (task 4)
+assets/                           # figures used by the webpage
 ```
 
-## Scientific scope
+## Data & provenance
 
-The workflow is based on the experimental design and reported endpoints in:
+The paper states "Data will be made available on request", so raw replicate-level
+data are not public. This analysis therefore uses, with explicit labels:
 
-Wang J, Riaz M, Babar S, Wang X, Xia X, Yan B, Jiang C. Iron-modified biochar alleviates salt-alkali stress in cotton by enhancing iron availability and rhizosphere microbiome-metabolite interactions. *Plant and Soil* 516, 2101-2120 (2025). https://doi.org/10.1007/s11104-025-07854-0
+- `author_summary` — exact mean ± SD, n = 3 (Table 1 material properties; Table 2 photosynthesis);
+- `author_report` — percentage/fold effects stated in Results and Tables S2–S4;
+- `digitized` — bar heights read from Figures 3–4 (descriptive only, no inferential statistics).
 
-The paper reports a pot experiment with CK, 1% BC, 2% BC, 1% BC@Fe, and 2% BC@Fe treatments, three replicates per treatment, and cotton cultivar Huamian 702. The published data are available on request rather than as an open raw dataset. Any literature-derived or digitized values must be labeled accordingly.
+No p values are invented from error bars, no simulated values are created, and
+digitized data are never presented as raw observations. Fresh biomass is reported
+as biomass, not cotton yield; without an Fe-only control the iron effect is an
+association, not proven synergy.
 
-## How to use
+## Reproduce
 
-Place the skill folder under `skills/` in the project repository. Provide the skill with either:
+```bash
+pip install numpy pandas matplotlib scipy
+python scripts/analyze.py
+python scripts/build_site.py
+bash scripts/upload.sh     # optional: push outputs to this repository
+```
 
-1. replicate-level experimental data in tidy CSV/XLSX format; or
-2. a clearly documented summary table containing mean, SD, and n values.
+## Results at a glance
 
-The skill will define the analysis, quality checks, figures, and output structure. It must not infer yield from fresh biomass or treat correlation as proof of causation.
+Under 2% BC@Fe vs CK: total fresh biomass +288.8%, net photosynthetic rate
++130.3% (Hedges' g = 3.35), leaf Na⁺ −36.8%, soil total salt −36.6%, soil EC
+−39.0%. Full details and limitations are in `outputs/report.md` and the
+interactive site.
 
+**Live site:** https://cjy777743.github.io/fe/
