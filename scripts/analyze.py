@@ -5,14 +5,14 @@ Workflow invocation: fe-biochar-cotton-saline-alkali SKILL
 Source: Wang et al. 2025, Plant and Soil 516:2101-2120,
         doi:10.1007/s11104-025-07854-0
 
-The paper states "Data will be made available on request", so NO raw
-replicate-level table is publicly available. This script therefore follows
-the SKILL's summary-only branch:
-  - exact author-reported summaries (Table 1, Table 2) -> provenance=author_summary
-  - author-reported percentage effects in Results text -> provenance=author_report
-  - bar heights read from published figures -> provenance=digitized
-No p values are invented from error bars. No simulated values are created.
-No raw replicate points are plotted.
+This script INVOKES the skill on the example dataset stored in data/raw/.
+All numbers are read from CSV files (no values are hardcoded here):
+  - data/raw/source_data.csv          -> author_summary / digitized summaries
+  - data/raw/reported_effects.csv     -> author_report percentage/fold effects
+  - data/raw/material_properties.csv  -> Table 1 material properties
+The data follow skills/.../references/data-schema.md. Provenance is carried
+per row and never mixed. No p values are invented from error bars; no
+simulated values are created; no raw replicate points are plotted.
 """
 import os, csv, math
 import numpy as np
@@ -24,6 +24,7 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from scipy.stats import spearmanr
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW = f"{ROOT}/data/raw"
 os.makedirs(f"{ROOT}/data/processed", exist_ok=True)
 os.makedirs(f"{ROOT}/outputs/tables", exist_ok=True)
 os.makedirs(f"{ROOT}/outputs/figures", exist_ok=True)
@@ -33,125 +34,43 @@ COLORS = ["#bdbdbd", "#f4a582", "#e6550d", "#7ba2c8", "#2166ac"]  # colorblind-s
 CIT = "Wang et al. 2025 Plant and Soil 516:2101-2120, doi:10.1007/s11104-025-07854-0"
 
 # ----------------------------------------------------------------------------
-# 1. SOURCE DATA
+# 1. LOAD SOURCE DATA (tidy CSV, see data-schema.md)
 # ----------------------------------------------------------------------------
-# Table 2: exact mean +/- SD, n=3, author_summary
-TABLE2 = {
-    "NPR":  dict(mean=[3.17,4.94,5.92,4.96,7.30], sd=[0.93,0.37,0.78,0.13,0.36],
-                 unit="umol m-2 s-1", label="Net photosynthetic rate", high=True,
-                 letters=["c","b","b","b","a"]),
-    "Ci":   dict(mean=[267.95,270.67,284.19,313.85,283.19], sd=[6.07,5.03,4.58,6.09,1.60],
-                 unit="umol mol-1", label="Intercellular CO2", high=None,
-                 letters=["c","c","b","a","b"]),
-    "Gs":   dict(mean=[54.33,92.33,110.44,122.58,125.33], sd=[7.23,12.86,7.43,4.10,4.04],
-                 unit="mmol m-2 s-1", label="Stomatal conductance", high=True,
-                 letters=["d","c","b","ab","a"]),
-    "TR":   dict(mean=[2.15,2.83,3.50,3.68,3.45], sd=[0.08,0.15,0.09,0.06,0.05],
-                 unit="mmol m-2 s-1", label="Transpiration rate", high=None,
-                 letters=["d","c","b","a","ab"]),
-    "WUE":  dict(mean=[1.22,1.61,1.64,1.35,2.03], sd=[0.11,0.10,0.14,0.05,0.06],
-                 unit="dimensionless", label="Water-use efficiency", high=True,
-                 letters=["c","b","b","c","a"]),
-}
+sdf = pd.read_csv(f"{RAW}/source_data.csv", encoding="utf-8-sig")
 
-# Figure 3 digitized means; SD estimated from published error bars (approximate)
-# Anchored to author text: 2% BC@Fe biomass +288.8% (3.9x), height +116.7%,
-# root length +104.7%; SPAD changes +6.6/+11.6/+14.0/+37.1% for 1BC/2BC/1BC@Fe/2BC@Fe.
-FIG3 = {
-    "biomass": dict(mean=[0.85,1.87,2.55,2.20,3.30], sd=[0.12,0.18,0.38,0.25,0.42],
-                    unit="g plant-1", label="Total fresh biomass", high=True,
-                    letters=["d","c","b","bc","a"]),
-    "height":  dict(mean=[10.0,15.0,18.0,16.5,21.7], sd=[0.8,0.6,1.3,1.0,1.4],
-                    unit="cm", label="Plant height", high=True,
-                    letters=["d","c","b","bc","a"]),
-    "rootlen": dict(mean=[7.0,8.9,12.8,10.8,14.3], sd=[1.0,1.2,1.6,1.4,1.1],
-                    unit="cm", label="Root length", high=True,
-                    letters=["d","cd","ab","bc","a"]),
-    "SPAD":    dict(mean=[31.5,33.6,35.2,35.9,43.2], sd=[1.0,0.7,0.8,1.0,1.6],
-                    unit="SPAD units", label="SPAD value", high=True,
-                    letters=["d","c","bc","b","a"]),
-}
+def _dir_to_high(x):
+    return True if x == "higher" else (False if x == "lower" else None)
 
-# Figure 4 (leaf tissue) digitized means; SD from error bars (approximate)
-FIG4 = {
-    "leaf_SOD": dict(mean=[215,245,268,268,273], sd=[18,16,20,15,18],
-                     unit="U g-1 FW", label="Leaf SOD activity", high=True,
-                     letters=["c",None,"a",None,"a"]),
-    "leaf_POD": dict(mean=[3300,4200,4500,4050,4600], sd=[420,480,520,400,500],
-                     unit="U g-1 FW min-1", label="Leaf POD activity", high=True,
-                     letters=["c","e","a","d","a"]),
-    "leaf_CAT": dict(mean=[8.5,9.5,11.5,12.5,19.5], sd=[1.2,1.4,1.6,1.5,2.4],
-                     unit="U g-1 FW min-1", label="Leaf CAT activity", high=True,
-                     letters=["e","e","bc","b","a"]),
-    "leaf_MDA": dict(mean=[0.50,0.55,0.52,0.46,0.37], sd=[0.06,0.05,0.06,0.05,0.04],
-                     unit="umol g-1 FW", label="Leaf MDA content", high=False,
-                     letters=["ab","a","a","b","bc"]),
-    "leaf_Na":  dict(mean=[6.9,5.8,5.5,5.8,4.36], sd=[0.4,0.3,0.3,0.3,0.3],
-                     unit="% of dry mass", label="Leaf Na+ content", high=False,
-                     letters=["a","b","b","b","c"]),
-}
-# K+/Na+, Ca2+/Na+, Mg2+/Na+ are reported as fold changes in text only:
-FOLD_TEXT = {
-    "K/Na":  {1:None, 2:None, 3:None, 4:2.8, 5:2.8},
-}
-
-# Author-reported effects in Results text (verbatim percentage/fold changes).
-# columns: endpoint, treatment, effect_type, value, unit, direction, source_locator
-REPORTED = [
-    ("Total fresh biomass","2% BC","fold",3.0,"x CK","higher beneficial","Abstract"),
-    ("Total fresh biomass","2% BC@Fe","percent",288.8,"% vs CK","higher beneficial","Results p.2107"),
-    ("Plant height","2% BC@Fe","percent",116.7,"% vs CK","higher beneficial","Results p.2107"),
-    ("Root length","2% BC@Fe","percent",104.7,"% vs CK","higher beneficial","Results p.2107"),
-    ("SPAD","1% BC","percent",6.6,"% vs CK","higher beneficial","Results p.2107"),
-    ("SPAD","2% BC","percent",11.6,"% vs CK","higher beneficial","Results p.2107"),
-    ("SPAD","1% BC@Fe","percent",14.0,"% vs CK","higher beneficial","Results p.2107"),
-    ("SPAD","2% BC@Fe","percent",37.1,"% vs CK","higher beneficial","Results p.2107"),
-    ("Leaf Fe","1% BC@Fe","percent",43.8,"% vs CK","higher beneficial","Results p.2107 / Table S2"),
-    ("Leaf Fe","2% BC@Fe","percent",171.4,"% vs CK","higher beneficial","Results p.2107 / Table S2"),
-    ("NPR","2% BC","percent",86.8,"% vs CK","higher beneficial","Results p.2107"),
-    ("NPR","2% BC@Fe","percent",130.5,"% vs CK","higher beneficial","Results p.2107"),
-    ("Leaf SOD","2% BC@Fe","percent",27.2,"% vs CK","higher beneficial","Results p.2107"),
-    ("Leaf POD","2% BC@Fe","percent",48.3,"% vs CK","higher beneficial","Results p.2107"),
-    ("Leaf CAT","2% BC@Fe","percent",161.4,"% vs CK","higher beneficial","Results p.2107"),
-    ("Leaf Na+","2% BC","percent",-19.9,"% vs CK","lower beneficial","Results p.2107"),
-    ("Leaf Na+","2% BC@Fe","percent",-36.8,"% vs CK","lower beneficial","Results p.2107"),
-    ("Leaf K+/Na+","2% BC@Fe","fold",2.8,"x CK","higher beneficial","Results p.2108"),
-    ("Leaf Ca2+/Na+","2% BC@Fe","fold",11.4,"x CK","higher beneficial","Results p.2108"),
-    ("Leaf Mg2+/Na+","2% BC@Fe","fold",3.2,"x CK","higher beneficial","Results p.2108"),
-    ("Soil water-soluble Na+","1% BC","percent",-14.5,"% vs CK","lower beneficial","Results p.2108"),
-    ("Soil water-soluble Na+","2% BC","percent",-33.4,"% vs CK","lower beneficial","Results p.2108"),
-    ("Soil water-soluble Na+","1% BC@Fe","percent",-15.3,"% vs CK","lower beneficial","Results p.2108"),
-    ("Soil water-soluble Na+","2% BC@Fe","percent",-40.6,"% vs CK","lower beneficial","Results p.2108"),
-    ("Soil HCO3-","1% BC","percent",-10.1,"% vs CK","lower beneficial","Results p.2108-2109"),
-    ("Soil HCO3-","2% BC","percent",-18.6,"% vs CK","lower beneficial","Results p.2108-2109"),
-    ("Soil HCO3-","1% BC@Fe","percent",-13.8,"% vs CK","lower beneficial","Results p.2108-2109"),
-    ("Soil HCO3-","2% BC@Fe","percent",-30.5,"% vs CK","lower beneficial","Results p.2108-2109"),
-    ("Soil total salt","2% BC@Fe","percent",-36.6,"% vs CK","lower beneficial","Results p.2109"),
-    ("Soil exchangeable Na+","2% BC@Fe","percent",-18.6,"% vs CK","lower beneficial","Results p.2109 / Table S3"),
-    ("Soil pH","2% BC","absolute",-0.26,"pH units","lower beneficial","Results p.2109 / Table S4"),
-    ("Soil pH","2% BC@Fe","absolute",-0.40,"pH units","lower beneficial","Results p.2109 / Table S4"),
-    ("Soil EC","2% BC","percent",-29.0,"% vs CK","lower beneficial","Results p.2109 / Table S4"),
-    ("Soil EC","2% BC@Fe","percent",-39.0,"% vs CK","lower beneficial","Results p.2109 / Table S4"),
-]
-
-# Table 1: biochar material properties (not a treatment comparison)
-TABLE1 = [
-    ("BC","pH",9.60,"-","author_summary","Table 1"),
-    ("BC@Fe","pH",4.69,"-","author_summary","Table 1"),
-    ("BC","Total C",463.0,"g kg-1","author_summary","Table 1"),
-    ("BC@Fe","Total C",461.4,"g kg-1","author_summary","Table 1"),
-    ("BC","Total Fe",0.20,"g kg-1","author_summary","Table 1"),
-    ("BC@Fe","Total Fe",2.09,"g kg-1","author_summary","Table 1"),
-    ("BC","Available Fe",2.24,"mg kg-1","author_summary","Table 1"),
-    ("BC@Fe","Available Fe",691.10,"mg kg-1","author_summary","Table 1"),
-    ("BC","Specific surface area",30.36,"m2 g-1","author_summary","Table 1"),
-    ("BC@Fe","Specific surface area",48.59,"m2 g-1","author_summary","Table 1"),
-]
+def _clean_letter(x):
+    if pd.isna(x) or str(x).strip() == "":
+        return None
+    return str(x).strip()
 
 ALL = {}
-for k,v in TABLE2.items():  ALL[k] = (v,"author_summary","Table 2")
-for k,v in FIG3.items():    ALL[k] = (v,"digitized","Fig. 3; anchored to Results text")
-for k,v in FIG4.items():    ALL[k] = (v,"digitized","Fig. 4")
+for key in sdf["endpoint"].drop_duplicates():
+    g = sdf[sdf["endpoint"] == key]
+    g = g.set_index("treatment").loc[TRTS]
+    d = dict(
+        mean=[float(v) for v in g["mean"]],
+        sd=[float(v) for v in g["sd"]],
+        unit=str(g["unit"].iloc[0]),
+        label=str(g["label"].iloc[0]),
+        high=_dir_to_high(str(g["beneficial_direction"].iloc[0])),
+        letters=[_clean_letter(v) for v in g["author_letter"]],
+    )
+    prov = str(g["provenance_type"].iloc[0])
+    src_loc = str(g["source_locator"].iloc[0])
+    ALL[key] = (d, prov, src_loc)
+
+REPORTED = [tuple(r) for r in pd.read_csv(
+    f"{RAW}/reported_effects.csv", encoding="utf-8-sig")[
+    ["endpoint", "treatment", "effect_type", "value", "unit",
+     "beneficial_direction", "source_locator"]].itertuples(index=False, name=None)]
+
+TABLE1 = [tuple(r) for r in pd.read_csv(
+    f"{RAW}/material_properties.csv", encoding="utf-8-sig")[
+    ["material", "property", "value", "unit", "provenance_type",
+     "source_locator"]].itertuples(index=False, name=None)]
 
 # ----------------------------------------------------------------------------
 # 2. PROVENANCE-AWARE SUMMARY TABLE
