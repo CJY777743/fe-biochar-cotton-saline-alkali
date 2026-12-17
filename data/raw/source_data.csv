@@ -1,0 +1,71 @@
+﻿endpoint,label,treatment,mean,sd,n,unit,beneficial_direction,author_letter,provenance_type,source_locator
+NPR,Net photosynthetic rate,CK,3.17,0.93,3,umol m-2 s-1,higher,c,author_summary,Table 2
+NPR,Net photosynthetic rate,1% BC,4.94,0.37,3,umol m-2 s-1,higher,b,author_summary,Table 2
+NPR,Net photosynthetic rate,2% BC,5.92,0.78,3,umol m-2 s-1,higher,b,author_summary,Table 2
+NPR,Net photosynthetic rate,1% BC@Fe,4.96,0.13,3,umol m-2 s-1,higher,b,author_summary,Table 2
+NPR,Net photosynthetic rate,2% BC@Fe,7.3,0.36,3,umol m-2 s-1,higher,a,author_summary,Table 2
+Ci,Intercellular CO2,CK,267.95,6.07,3,umol mol-1,context_dependent,c,author_summary,Table 2
+Ci,Intercellular CO2,1% BC,270.67,5.03,3,umol mol-1,context_dependent,c,author_summary,Table 2
+Ci,Intercellular CO2,2% BC,284.19,4.58,3,umol mol-1,context_dependent,b,author_summary,Table 2
+Ci,Intercellular CO2,1% BC@Fe,313.85,6.09,3,umol mol-1,context_dependent,a,author_summary,Table 2
+Ci,Intercellular CO2,2% BC@Fe,283.19,1.6,3,umol mol-1,context_dependent,b,author_summary,Table 2
+Gs,Stomatal conductance,CK,54.33,7.23,3,mmol m-2 s-1,higher,d,author_summary,Table 2
+Gs,Stomatal conductance,1% BC,92.33,12.86,3,mmol m-2 s-1,higher,c,author_summary,Table 2
+Gs,Stomatal conductance,2% BC,110.44,7.43,3,mmol m-2 s-1,higher,b,author_summary,Table 2
+Gs,Stomatal conductance,1% BC@Fe,122.58,4.1,3,mmol m-2 s-1,higher,ab,author_summary,Table 2
+Gs,Stomatal conductance,2% BC@Fe,125.33,4.04,3,mmol m-2 s-1,higher,a,author_summary,Table 2
+TR,Transpiration rate,CK,2.15,0.08,3,mmol m-2 s-1,context_dependent,d,author_summary,Table 2
+TR,Transpiration rate,1% BC,2.83,0.15,3,mmol m-2 s-1,context_dependent,c,author_summary,Table 2
+TR,Transpiration rate,2% BC,3.5,0.09,3,mmol m-2 s-1,context_dependent,b,author_summary,Table 2
+TR,Transpiration rate,1% BC@Fe,3.68,0.06,3,mmol m-2 s-1,context_dependent,a,author_summary,Table 2
+TR,Transpiration rate,2% BC@Fe,3.45,0.05,3,mmol m-2 s-1,context_dependent,ab,author_summary,Table 2
+WUE,Water-use efficiency,CK,1.22,0.11,3,dimensionless,higher,c,author_summary,Table 2
+WUE,Water-use efficiency,1% BC,1.61,0.1,3,dimensionless,higher,b,author_summary,Table 2
+WUE,Water-use efficiency,2% BC,1.64,0.14,3,dimensionless,higher,b,author_summary,Table 2
+WUE,Water-use efficiency,1% BC@Fe,1.35,0.05,3,dimensionless,higher,c,author_summary,Table 2
+WUE,Water-use efficiency,2% BC@Fe,2.03,0.06,3,dimensionless,higher,a,author_summary,Table 2
+biomass,Total fresh biomass,CK,0.85,0.12,,g plant-1,higher,d,digitized,Fig. 3; anchored to Results text
+biomass,Total fresh biomass,1% BC,1.87,0.18,,g plant-1,higher,c,digitized,Fig. 3; anchored to Results text
+biomass,Total fresh biomass,2% BC,2.55,0.38,,g plant-1,higher,b,digitized,Fig. 3; anchored to Results text
+biomass,Total fresh biomass,1% BC@Fe,2.2,0.25,,g plant-1,higher,bc,digitized,Fig. 3; anchored to Results text
+biomass,Total fresh biomass,2% BC@Fe,3.3,0.42,,g plant-1,higher,a,digitized,Fig. 3; anchored to Results text
+height,Plant height,CK,10.0,0.8,,cm,higher,d,digitized,Fig. 3; anchored to Results text
+height,Plant height,1% BC,15.0,0.6,,cm,higher,c,digitized,Fig. 3; anchored to Results text
+height,Plant height,2% BC,18.0,1.3,,cm,higher,b,digitized,Fig. 3; anchored to Results text
+height,Plant height,1% BC@Fe,16.5,1.0,,cm,higher,bc,digitized,Fig. 3; anchored to Results text
+height,Plant height,2% BC@Fe,21.7,1.4,,cm,higher,a,digitized,Fig. 3; anchored to Results text
+rootlen,Root length,CK,7.0,1.0,,cm,higher,d,digitized,Fig. 3; anchored to Results text
+rootlen,Root length,1% BC,8.9,1.2,,cm,higher,cd,digitized,Fig. 3; anchored to Results text
+rootlen,Root length,2% BC,12.8,1.6,,cm,higher,ab,digitized,Fig. 3; anchored to Results text
+rootlen,Root length,1% BC@Fe,10.8,1.4,,cm,higher,bc,digitized,Fig. 3; anchored to Results text
+rootlen,Root length,2% BC@Fe,14.3,1.1,,cm,higher,a,digitized,Fig. 3; anchored to Results text
+SPAD,SPAD value,CK,31.5,1.0,,SPAD units,higher,d,digitized,Fig. 3; anchored to Results text
+SPAD,SPAD value,1% BC,33.6,0.7,,SPAD units,higher,c,digitized,Fig. 3; anchored to Results text
+SPAD,SPAD value,2% BC,35.2,0.8,,SPAD units,higher,bc,digitized,Fig. 3; anchored to Results text
+SPAD,SPAD value,1% BC@Fe,35.9,1.0,,SPAD units,higher,b,digitized,Fig. 3; anchored to Results text
+SPAD,SPAD value,2% BC@Fe,43.2,1.6,,SPAD units,higher,a,digitized,Fig. 3; anchored to Results text
+leaf_SOD,Leaf SOD activity,CK,215.0,18.0,,U g-1 FW,higher,c,digitized,Fig. 4
+leaf_SOD,Leaf SOD activity,1% BC,245.0,16.0,,U g-1 FW,higher,,digitized,Fig. 4
+leaf_SOD,Leaf SOD activity,2% BC,268.0,20.0,,U g-1 FW,higher,a,digitized,Fig. 4
+leaf_SOD,Leaf SOD activity,1% BC@Fe,268.0,15.0,,U g-1 FW,higher,,digitized,Fig. 4
+leaf_SOD,Leaf SOD activity,2% BC@Fe,273.0,18.0,,U g-1 FW,higher,a,digitized,Fig. 4
+leaf_POD,Leaf POD activity,CK,3300.0,420.0,,U g-1 FW min-1,higher,c,digitized,Fig. 4
+leaf_POD,Leaf POD activity,1% BC,4200.0,480.0,,U g-1 FW min-1,higher,e,digitized,Fig. 4
+leaf_POD,Leaf POD activity,2% BC,4500.0,520.0,,U g-1 FW min-1,higher,a,digitized,Fig. 4
+leaf_POD,Leaf POD activity,1% BC@Fe,4050.0,400.0,,U g-1 FW min-1,higher,d,digitized,Fig. 4
+leaf_POD,Leaf POD activity,2% BC@Fe,4600.0,500.0,,U g-1 FW min-1,higher,a,digitized,Fig. 4
+leaf_CAT,Leaf CAT activity,CK,8.5,1.2,,U g-1 FW min-1,higher,e,digitized,Fig. 4
+leaf_CAT,Leaf CAT activity,1% BC,9.5,1.4,,U g-1 FW min-1,higher,e,digitized,Fig. 4
+leaf_CAT,Leaf CAT activity,2% BC,11.5,1.6,,U g-1 FW min-1,higher,bc,digitized,Fig. 4
+leaf_CAT,Leaf CAT activity,1% BC@Fe,12.5,1.5,,U g-1 FW min-1,higher,b,digitized,Fig. 4
+leaf_CAT,Leaf CAT activity,2% BC@Fe,19.5,2.4,,U g-1 FW min-1,higher,a,digitized,Fig. 4
+leaf_MDA,Leaf MDA content,CK,0.5,0.06,,umol g-1 FW,lower,ab,digitized,Fig. 4
+leaf_MDA,Leaf MDA content,1% BC,0.55,0.05,,umol g-1 FW,lower,a,digitized,Fig. 4
+leaf_MDA,Leaf MDA content,2% BC,0.52,0.06,,umol g-1 FW,lower,a,digitized,Fig. 4
+leaf_MDA,Leaf MDA content,1% BC@Fe,0.46,0.05,,umol g-1 FW,lower,b,digitized,Fig. 4
+leaf_MDA,Leaf MDA content,2% BC@Fe,0.37,0.04,,umol g-1 FW,lower,bc,digitized,Fig. 4
+leaf_Na,Leaf Na+ content,CK,6.9,0.4,,% of dry mass,lower,a,digitized,Fig. 4
+leaf_Na,Leaf Na+ content,1% BC,5.8,0.3,,% of dry mass,lower,b,digitized,Fig. 4
+leaf_Na,Leaf Na+ content,2% BC,5.5,0.3,,% of dry mass,lower,b,digitized,Fig. 4
+leaf_Na,Leaf Na+ content,1% BC@Fe,5.8,0.3,,% of dry mass,lower,b,digitized,Fig. 4
+leaf_Na,Leaf Na+ content,2% BC@Fe,4.36,0.3,,% of dry mass,lower,c,digitized,Fig. 4
