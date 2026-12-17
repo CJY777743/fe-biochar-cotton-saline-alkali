@@ -20,6 +20,7 @@
 - **科学问题**：铁改性生物炭是否比普通生物炭更有效地缓解棉花盐碱胁迫？
 - **数据来源**：Wang 等（2025）*Plant and Soil* 论文（doi:10.1007/s11104-025-07854-0）。原文说明原始数据"需申请"，故分析采用带明确溯源标记的汇总数据：Table 1/2 的均值±SD（`author_summary`）、正文与补充表给出的百分比效应（`author_report`）、Figure 3/4 读取的柱高（`digitized`，仅用于描述）。
 - **核心结果**：2% BC@Fe 相较 CK 使鲜重 +288.8%、净光合速率 +130.3%（Hedges' g = 3.35）、叶片 Na⁺ −36.8%、土壤总盐 −36.6%、土壤 EC −39.0%。局限：无 Fe-only 对照，铁改性的贡献只能作关联性描述；盆栽鲜重不等于产量。
-- **仓库结构**：`skills/` 为 SKILL 定义与数据规范；`scripts/` 为分析与建站脚本；`data/processed/` 为分析数据字典；`outputs/` 为结果表、图与报告；根目录 `index.html` 与 `assets/` 为 GitHub Pages 网页。
+- **仓库结构**：`skills/` 为 SKILL 定义与数据规范；`scripts/` 为分析与建站脚本；`data/raw/` 为落盘的示例输入数据（脚本从此处读取，数值不硬编码）；`data/processed/` 为分析数据字典；`outputs/` 为结果表、图与报告；根目录 `index.html` 与 `assets/` 为 GitHub Pages 网页。
+- **调用记录**：本次"调用 SKILL 完成分析"的输入、步骤、关键判断与产出逐步记于 `WORKFLOW_LOG.md`，对应作业第 3 条要求。
 - **复现**：`pip install numpy pandas matplotlib scipy` → `python scripts/analyze.py` → `python scripts/build_site.py`。
 - **在线结果**：https://cjy777743.github.io/fe/
