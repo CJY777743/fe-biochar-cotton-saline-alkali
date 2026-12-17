@@ -50,7 +50,7 @@
 - 数据表：`outputs/tables/`（4 张）、`data/processed/analysis_ready.csv`、`data/processed/data_dictionary.csv`
 - 图件：`outputs/figures/`（fig01–fig06，SVG + PNG 共 12 个文件）
 - 报告与网页：`outputs/report.md`、`index.html`、`assets/`
-- 线上地址：https://cjy777743.github.io/fe/
+- 线上地址：https://cjy777743.github.io/fe-biochar-cotton-saline-alkali/
 
 ## 7. 复现命令
 
