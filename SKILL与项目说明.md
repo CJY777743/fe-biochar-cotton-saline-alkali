@@ -23,4 +23,4 @@
 - **仓库结构**：`skills/` 为 SKILL 定义与数据规范；`scripts/` 为分析与建站脚本；`data/raw/` 为落盘的示例输入数据（脚本从此处读取，数值不硬编码）；`data/processed/` 为分析数据字典；`outputs/` 为结果表、图与报告；根目录 `index.html` 与 `assets/` 为 GitHub Pages 网页。
 - **调用记录**：本次"调用 SKILL 完成分析"的输入、步骤、关键判断与产出逐步记于 `WORKFLOW_LOG.md`，对应作业第 3 条要求。
 - **复现**：`pip install numpy pandas matplotlib scipy` → `python scripts/analyze.py` → `python scripts/build_site.py`。
-- **在线结果**：https://cjy777743.github.io/fe/
+- **在线结果**：https://cjy777743.github.io/fe-biochar-cotton-saline-alkali/
