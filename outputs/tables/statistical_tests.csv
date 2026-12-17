@@ -1,0 +1,105 @@
+﻿endpoint,treatment,analysis,author_significance_letter,p_value,note
+NPR,CK,"Hedges g with 95% CI from published mean/SD, n=3",c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+NPR,1% BC,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+NPR,2% BC,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+NPR,1% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+NPR,2% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Ci,CK,"Hedges g with 95% CI from published mean/SD, n=3",c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Ci,1% BC,"Hedges g with 95% CI from published mean/SD, n=3",c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Ci,2% BC,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Ci,1% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Ci,2% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Gs,CK,"Hedges g with 95% CI from published mean/SD, n=3",d,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Gs,1% BC,"Hedges g with 95% CI from published mean/SD, n=3",c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Gs,2% BC,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Gs,1% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",ab,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Gs,2% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+TR,CK,"Hedges g with 95% CI from published mean/SD, n=3",d,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+TR,1% BC,"Hedges g with 95% CI from published mean/SD, n=3",c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+TR,2% BC,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+TR,1% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+TR,2% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",ab,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+WUE,CK,"Hedges g with 95% CI from published mean/SD, n=3",c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+WUE,1% BC,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+WUE,2% BC,"Hedges g with 95% CI from published mean/SD, n=3",b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+WUE,1% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+WUE,2% BC@Fe,"Hedges g with 95% CI from published mean/SD, n=3",a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+biomass,CK,Descriptive comparison only (digitized),d,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+biomass,1% BC,Descriptive comparison only (digitized),c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+biomass,2% BC,Descriptive comparison only (digitized),b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+biomass,1% BC@Fe,Descriptive comparison only (digitized),bc,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+biomass,2% BC@Fe,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+height,CK,Descriptive comparison only (digitized),d,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+height,1% BC,Descriptive comparison only (digitized),c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+height,2% BC,Descriptive comparison only (digitized),b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+height,1% BC@Fe,Descriptive comparison only (digitized),bc,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+height,2% BC@Fe,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+rootlen,CK,Descriptive comparison only (digitized),d,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+rootlen,1% BC,Descriptive comparison only (digitized),cd,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+rootlen,2% BC,Descriptive comparison only (digitized),ab,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+rootlen,1% BC@Fe,Descriptive comparison only (digitized),bc,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+rootlen,2% BC@Fe,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+SPAD,CK,Descriptive comparison only (digitized),d,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+SPAD,1% BC,Descriptive comparison only (digitized),c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+SPAD,2% BC,Descriptive comparison only (digitized),bc,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+SPAD,1% BC@Fe,Descriptive comparison only (digitized),b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+SPAD,2% BC@Fe,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_SOD,CK,Descriptive comparison only (digitized),c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_SOD,1% BC,Descriptive comparison only (digitized),,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_SOD,2% BC,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_SOD,1% BC@Fe,Descriptive comparison only (digitized),,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_SOD,2% BC@Fe,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_POD,CK,Descriptive comparison only (digitized),c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_POD,1% BC,Descriptive comparison only (digitized),e,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_POD,2% BC,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_POD,1% BC@Fe,Descriptive comparison only (digitized),d,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_POD,2% BC@Fe,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_CAT,CK,Descriptive comparison only (digitized),e,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_CAT,1% BC,Descriptive comparison only (digitized),e,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_CAT,2% BC,Descriptive comparison only (digitized),bc,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_CAT,1% BC@Fe,Descriptive comparison only (digitized),b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_CAT,2% BC@Fe,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_MDA,CK,Descriptive comparison only (digitized),ab,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_MDA,1% BC,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_MDA,2% BC,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_MDA,1% BC@Fe,Descriptive comparison only (digitized),b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_MDA,2% BC@Fe,Descriptive comparison only (digitized),bc,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_Na,CK,Descriptive comparison only (digitized),a,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_Na,1% BC,Descriptive comparison only (digitized),b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_Na,2% BC,Descriptive comparison only (digitized),b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_Na,1% BC@Fe,Descriptive comparison only (digitized),b,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+leaf_Na,2% BC@Fe,Descriptive comparison only (digitized),c,not computed,"Original paper used one-way ANOVA + Duncan test (P<0.05); letters transcribed, p values not reconstructed from summaries."
+Total fresh biomass,2% BC,Author-reported effect (verbatim),,not computed,fold 3.0 x CK; Abstract
+Total fresh biomass,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 288.8 % vs CK; Results p.2107
+Plant height,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 116.7 % vs CK; Results p.2107
+Root length,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 104.7 % vs CK; Results p.2107
+SPAD,1% BC,Author-reported effect (verbatim),,not computed,percent 6.6 % vs CK; Results p.2107
+SPAD,2% BC,Author-reported effect (verbatim),,not computed,percent 11.6 % vs CK; Results p.2107
+SPAD,1% BC@Fe,Author-reported effect (verbatim),,not computed,percent 14.0 % vs CK; Results p.2107
+SPAD,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 37.1 % vs CK; Results p.2107
+Leaf Fe,1% BC@Fe,Author-reported effect (verbatim),,not computed,percent 43.8 % vs CK; Results p.2107 / Table S2
+Leaf Fe,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 171.4 % vs CK; Results p.2107 / Table S2
+NPR,2% BC,Author-reported effect (verbatim),,not computed,percent 86.8 % vs CK; Results p.2107
+NPR,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 130.5 % vs CK; Results p.2107
+Leaf SOD,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 27.2 % vs CK; Results p.2107
+Leaf POD,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 48.3 % vs CK; Results p.2107
+Leaf CAT,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent 161.4 % vs CK; Results p.2107
+Leaf Na+,2% BC,Author-reported effect (verbatim),,not computed,percent -19.9 % vs CK; Results p.2107
+Leaf Na+,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent -36.8 % vs CK; Results p.2107
+Leaf K+/Na+,2% BC@Fe,Author-reported effect (verbatim),,not computed,fold 2.8 x CK; Results p.2108
+Leaf Ca2+/Na+,2% BC@Fe,Author-reported effect (verbatim),,not computed,fold 11.4 x CK; Results p.2108
+Leaf Mg2+/Na+,2% BC@Fe,Author-reported effect (verbatim),,not computed,fold 3.2 x CK; Results p.2108
+Soil water-soluble Na+,1% BC,Author-reported effect (verbatim),,not computed,percent -14.5 % vs CK; Results p.2108
+Soil water-soluble Na+,2% BC,Author-reported effect (verbatim),,not computed,percent -33.4 % vs CK; Results p.2108
+Soil water-soluble Na+,1% BC@Fe,Author-reported effect (verbatim),,not computed,percent -15.3 % vs CK; Results p.2108
+Soil water-soluble Na+,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent -40.6 % vs CK; Results p.2108
+Soil HCO3-,1% BC,Author-reported effect (verbatim),,not computed,percent -10.1 % vs CK; Results p.2108-2109
+Soil HCO3-,2% BC,Author-reported effect (verbatim),,not computed,percent -18.6 % vs CK; Results p.2108-2109
+Soil HCO3-,1% BC@Fe,Author-reported effect (verbatim),,not computed,percent -13.8 % vs CK; Results p.2108-2109
+Soil HCO3-,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent -30.5 % vs CK; Results p.2108-2109
+Soil total salt,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent -36.6 % vs CK; Results p.2109
+Soil exchangeable Na+,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent -18.6 % vs CK; Results p.2109 / Table S3
+Soil pH,2% BC,Author-reported effect (verbatim),,not computed,absolute -0.26 pH units; Results p.2109 / Table S4
+Soil pH,2% BC@Fe,Author-reported effect (verbatim),,not computed,absolute -0.4 pH units; Results p.2109 / Table S4
+Soil EC,2% BC,Author-reported effect (verbatim),,not computed,percent -29.0 % vs CK; Results p.2109 / Table S4
+Soil EC,2% BC@Fe,Author-reported effect (verbatim),,not computed,percent -39.0 % vs CK; Results p.2109 / Table S4
