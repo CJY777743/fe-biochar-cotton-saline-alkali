@@ -1,0 +1,57 @@
+﻿endpoint,label,treatment,ck_mean,treated_mean,absolute_change,percent_change,hedges_g,g_ci_low,g_ci_high,effect_metric_basis,provenance_type,unit
+NPR,Net photosynthetic rate,1% BC,3.17,4.94,1.7700000000000005,55.83596214511043,1.429090399987236,-0.4528710302185106,3.3110518301929828,"published mean/SD, n=3",author_summary,umol m-2 s-1
+NPR,Net photosynthetic rate,2% BC,3.17,5.92,2.75,86.75078864353313,1.8308975711681605,-0.2113527424766759,3.873147884812997,"published mean/SD, n=3",author_summary,umol m-2 s-1
+NPR,Net photosynthetic rate,1% BC@Fe,3.17,4.96,1.79,56.46687697160884,1.5404405165460728,-0.3832436079587018,3.4641246410508475,"published mean/SD, n=3",author_summary,umol m-2 s-1
+NPR,Net photosynthetic rate,2% BC@Fe,3.17,7.3,4.13,130.28391167192427,3.3467602878506004,0.5290142114214675,6.164506364279733,"published mean/SD, n=3",author_summary,umol m-2 s-1
+Ci,Intercellular CO2,1% BC,267.95,270.67,2.7200000000000273,1.0151147602164685,0.27883029720587715,-1.3331251787799687,1.890785773191723,"published mean/SD, n=3",author_summary,umol mol-1
+Ci,Intercellular CO2,2% BC,267.95,284.19,16.24000000000001,6.060832244821799,1.7259135890484576,-0.2719542059529687,3.723781384049884,"published mean/SD, n=3",author_summary,umol mol-1
+Ci,Intercellular CO2,1% BC@Fe,267.95,313.85,45.900000000000034,17.130061578652747,4.313903939541403,0.9231109827376138,7.704696896345192,"published mean/SD, n=3",author_summary,umol mol-1
+Ci,Intercellular CO2,2% BC@Fe,267.95,283.19,15.240000000000009,5.687628288859865,1.9619448772722772,-0.13792793051997676,4.061817685064531,"published mean/SD, n=3",author_summary,umol mol-1
+Gs,Stomatal conductance,1% BC,54.33,92.33,38.0,69.9429412847414,2.0815110263305137,-0.07293171312910296,4.23595376579013,"published mean/SD, n=3",author_summary,mmol m-2 s-1
+Gs,Stomatal conductance,2% BC,54.33,110.44,56.11,103.27627461807474,4.373789058203626,0.9463545335001351,7.8012235829071175,"published mean/SD, n=3",author_summary,mmol m-2 s-1
+Gs,Stomatal conductance,1% BC@Fe,54.33,122.58,68.25,125.62120375483158,6.635815838467958,1.7669126394687273,11.50471903746719,"published mean/SD, n=3",author_summary,mmol m-2 s-1
+Gs,Stomatal conductance,2% BC@Fe,54.33,125.33,71.0,130.68286397938525,6.927725170516721,1.8673412087786838,11.98810913225476,"published mean/SD, n=3",author_summary,mmol m-2 s-1
+TR,Transpiration rate,1% BC,2.15,2.83,0.6800000000000002,31.627906976744196,3.2324881425670755,0.47955031786658475,5.985425967267567,"published mean/SD, n=3",author_summary,mmol m-2 s-1
+TR,Transpiration rate,2% BC,2.15,3.5,1.35,62.79069767441862,9.059969101083999,2.580976700352566,15.538961501815432,"published mean/SD, n=3",author_summary,mmol m-2 s-1
+TR,Transpiration rate,1% BC@Fe,2.15,3.68,1.5300000000000002,71.16279069767444,12.364267145319062,3.6480930610853886,21.080441229552733,"published mean/SD, n=3",author_summary,mmol m-2 s-1
+TR,Transpiration rate,2% BC@Fe,2.15,3.45,1.3000000000000003,60.46511627906979,11.135899379367084,3.2549203341208353,19.01687842461333,"published mean/SD, n=3",author_summary,mmol m-2 s-1
+WUE,Water-use efficiency,1% BC,1.22,1.61,0.3900000000000001,31.967213114754113,2.1200466596600314,-0.05236502991899661,4.292458349239059,"published mean/SD, n=3",author_summary,dimensionless
+WUE,Water-use efficiency,2% BC,1.22,1.64,0.41999999999999993,34.42622950819671,1.90632352989489,-0.16880219951275977,3.98144925930254,"published mean/SD, n=3",author_summary,dimensionless
+WUE,Water-use efficiency,1% BC@Fe,1.22,1.35,0.13000000000000012,10.655737704918042,0.8694485220283992,-0.8405425324489904,2.5794395765057887,"published mean/SD, n=3",author_summary,dimensionless
+WUE,Water-use efficiency,2% BC@Fe,1.22,2.03,0.8099999999999998,66.3934426229508,5.22410794132927,1.2660338208636386,9.1821820617949,"published mean/SD, n=3",author_summary,dimensionless
+biomass,Total fresh biomass,1% BC,0.85,1.87,1.02,120.0,,,,digitized means; descriptive only,digitized,g plant-1
+biomass,Total fresh biomass,2% BC,0.85,2.55,1.6999999999999997,199.99999999999997,,,,digitized means; descriptive only,digitized,g plant-1
+biomass,Total fresh biomass,1% BC@Fe,0.85,2.2,1.35,158.82352941176472,,,,digitized means; descriptive only,digitized,g plant-1
+biomass,Total fresh biomass,2% BC@Fe,0.85,3.3,2.4499999999999997,288.2352941176471,,,,digitized means; descriptive only,digitized,g plant-1
+height,Plant height,1% BC,10.0,15.0,5.0,50.0,,,,digitized means; descriptive only,digitized,cm
+height,Plant height,2% BC,10.0,18.0,8.0,80.0,,,,digitized means; descriptive only,digitized,cm
+height,Plant height,1% BC@Fe,10.0,16.5,6.5,65.0,,,,digitized means; descriptive only,digitized,cm
+height,Plant height,2% BC@Fe,10.0,21.7,11.7,117.0,,,,digitized means; descriptive only,digitized,cm
+rootlen,Root length,1% BC,7.0,8.9,1.9000000000000004,27.142857142857146,,,,digitized means; descriptive only,digitized,cm
+rootlen,Root length,2% BC,7.0,12.8,5.800000000000001,82.85714285714286,,,,digitized means; descriptive only,digitized,cm
+rootlen,Root length,1% BC@Fe,7.0,10.8,3.8000000000000007,54.28571428571429,,,,digitized means; descriptive only,digitized,cm
+rootlen,Root length,2% BC@Fe,7.0,14.3,7.300000000000001,104.28571428571429,,,,digitized means; descriptive only,digitized,cm
+SPAD,SPAD value,1% BC,31.5,33.6,2.1000000000000014,6.6666666666666705,,,,digitized means; descriptive only,digitized,SPAD units
+SPAD,SPAD value,2% BC,31.5,35.2,3.700000000000003,11.746031746031756,,,,digitized means; descriptive only,digitized,SPAD units
+SPAD,SPAD value,1% BC@Fe,31.5,35.9,4.399999999999999,13.968253968253963,,,,digitized means; descriptive only,digitized,SPAD units
+SPAD,SPAD value,2% BC@Fe,31.5,43.2,11.700000000000003,37.14285714285715,,,,digitized means; descriptive only,digitized,SPAD units
+leaf_SOD,Leaf SOD activity,1% BC,215.0,245.0,30.0,13.953488372093023,,,,digitized means; descriptive only,digitized,U g-1 FW
+leaf_SOD,Leaf SOD activity,2% BC,215.0,268.0,53.0,24.651162790697676,,,,digitized means; descriptive only,digitized,U g-1 FW
+leaf_SOD,Leaf SOD activity,1% BC@Fe,215.0,268.0,53.0,24.651162790697676,,,,digitized means; descriptive only,digitized,U g-1 FW
+leaf_SOD,Leaf SOD activity,2% BC@Fe,215.0,273.0,58.0,26.976744186046513,,,,digitized means; descriptive only,digitized,U g-1 FW
+leaf_POD,Leaf POD activity,1% BC,3300.0,4200.0,900.0,27.27272727272727,,,,digitized means; descriptive only,digitized,U g-1 FW min-1
+leaf_POD,Leaf POD activity,2% BC,3300.0,4500.0,1200.0,36.36363636363637,,,,digitized means; descriptive only,digitized,U g-1 FW min-1
+leaf_POD,Leaf POD activity,1% BC@Fe,3300.0,4050.0,750.0,22.727272727272727,,,,digitized means; descriptive only,digitized,U g-1 FW min-1
+leaf_POD,Leaf POD activity,2% BC@Fe,3300.0,4600.0,1300.0,39.39393939393939,,,,digitized means; descriptive only,digitized,U g-1 FW min-1
+leaf_CAT,Leaf CAT activity,1% BC,8.5,9.5,1.0,11.76470588235294,,,,digitized means; descriptive only,digitized,U g-1 FW min-1
+leaf_CAT,Leaf CAT activity,2% BC,8.5,11.5,3.0,35.294117647058826,,,,digitized means; descriptive only,digitized,U g-1 FW min-1
+leaf_CAT,Leaf CAT activity,1% BC@Fe,8.5,12.5,4.0,47.05882352941176,,,,digitized means; descriptive only,digitized,U g-1 FW min-1
+leaf_CAT,Leaf CAT activity,2% BC@Fe,8.5,19.5,11.0,129.41176470588235,,,,digitized means; descriptive only,digitized,U g-1 FW min-1
+leaf_MDA,Leaf MDA content,1% BC,0.5,0.55,0.050000000000000044,10.000000000000009,,,,digitized means; descriptive only,digitized,umol g-1 FW
+leaf_MDA,Leaf MDA content,2% BC,0.5,0.52,0.020000000000000018,4.0000000000000036,,,,digitized means; descriptive only,digitized,umol g-1 FW
+leaf_MDA,Leaf MDA content,1% BC@Fe,0.5,0.46,-0.03999999999999998,-7.9999999999999964,,,,digitized means; descriptive only,digitized,umol g-1 FW
+leaf_MDA,Leaf MDA content,2% BC@Fe,0.5,0.37,-0.13,-26.0,,,,digitized means; descriptive only,digitized,umol g-1 FW
+leaf_Na,Leaf Na+ content,1% BC,6.9,5.8,-1.1000000000000005,-15.942028985507253,,,,digitized means; descriptive only,digitized,% of dry mass
+leaf_Na,Leaf Na+ content,2% BC,6.9,5.5,-1.4000000000000004,-20.289855072463773,,,,digitized means; descriptive only,digitized,% of dry mass
+leaf_Na,Leaf Na+ content,1% BC@Fe,6.9,5.8,-1.1000000000000005,-15.942028985507253,,,,digitized means; descriptive only,digitized,% of dry mass
+leaf_Na,Leaf Na+ content,2% BC@Fe,6.9,4.36,-2.54,-36.811594202898554,,,,digitized means; descriptive only,digitized,% of dry mass
